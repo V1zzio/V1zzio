@@ -1,16 +1,22 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=4a5568&height=150&section=header&text=Vizzio&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" />
+</div>
 
-<!--
-**V1zzio/V1zzio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <h3>just coding and eating cookies</h3>
+  <p>small projects, random ideas, no big plans.</p>
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🍪 About Me
+
+Hey, I'm **Vizzio**. I just like coding random small stuff and eating cookies.
+
+- 🍪 Probably eating a cookie right now
+- 🛠️ Messing around with small scripts and side projects
+- 🌱 Learning whatever seems fun at the moment
+- 🎯 Keep it simple, don't overcomplicate
+
+---
+
