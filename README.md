@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077b6&height=180&section=header&text=Vizzio&fontSize=55&fontColor=ffffff&desc=Coding%20by%20the%20sea&descAlignY=75&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077b6&height=180&section=header&text=Vizzio&fontSize=55&fontColor=ffffff" width="100%" />
 </div>
 
 ---
