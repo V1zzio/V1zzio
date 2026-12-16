@@ -1,18 +1,28 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=38bdf8&height=150&section=header&text=Vizzio&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0ea5e9&height=180&section=header&text=Vizzio&fontSize=55&fontColor=ffffff&desc=18%20%7C%20Mazandaran&descAlignY=75&descSize=18" width="100%" />
 </div>
 
-<div align="center">
-  <h3>۱۸ سالمه، اهل مازندران</h3>
-  <p>یه دولوپر ساده</p>
-</div>
+---
+
+##
+
+سلام! من **Vizzio** هستم. ۱۸ سالمه و اهل مازندرانم. بیشتر وقت آزادم رو با کد زدن و ساختن پروژه‌های کوچیک می‌گذرونم.
+
+- 💻 با پایتون، HTML، CSS، JavaScript و ... کار می‌کنم
+- 🛠️ چیزهای کوچیک و کاربردی می‌سازم
+- 🌱 هر چیزی که برام جذاب باشه یاد می‌گیرم
+
+---
+
+## چیزایی که دوست دارم
+
+- 🎧 گوش دادن به موسیقی وقتی دارم کد می‌زنم
+- 🌙 شب‌ها که همه خوابن و میشه راحت کد زد
+- 🎮 گیم وقتی حوصله کد زدن نیست
+- ☕ قهوه و چای
 
 ---
 
 
 
-سلام، من **Vizzio** هستم. ۱۸ سالمه و اهل مازندرانم. وقت آزادم رو با کد زدن و ساختن پروژه‌های کوچیک می‌گذرونم.
-
-- 💻 با پایتون، HTML، CSS، JavaScript و ... کار می‌کنم
-- 🛠️ چیزهای کوچیک و کاربردی می‌سازم
-- 🌱 هر چیزی که برام جذاب باشه یاد می‌گیرم
+> سعی می‌کنم چیزهایی بسازم که خودم هم ازشون استفاده کنم، حتی اگه خیلی کوچیک باشن.
