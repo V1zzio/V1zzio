@@ -1,10 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0ea5e9&height=180&section=header&text=Vizzio&fontSize=55&fontColor=ffffff&desc=18%20%7C%20Mazandaran&descAlignY=75&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077b6&height=180&section=header&text=Vizzio&fontSize=55&fontColor=ffffff&desc=Coding%20by%20the%20sea&descAlignY=75&descSize=18" width="100%" />
 </div>
 
 ---
 
-##
 
 سلام! من **Vizzio** هستم. ۱۸ سالمه و اهل مازندرانم. بیشتر وقت آزادم رو با کد زدن و ساختن پروژه‌های کوچیک می‌گذرونم.
 
@@ -14,7 +13,6 @@
 
 ---
 
-## چیزایی که دوست دارم
 
 - 🎧 گوش دادن به موسیقی وقتی دارم کد می‌زنم
 - 🌙 شب‌ها که همه خوابن و میشه راحت کد زد
@@ -22,7 +20,6 @@
 - ☕ قهوه و چای
 
 ---
-
 
 
 > سعی می‌کنم چیزهایی بسازم که خودم هم ازشون استفاده کنم، حتی اگه خیلی کوچیک باشن.
